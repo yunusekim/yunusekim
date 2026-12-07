@@ -55,16 +55,7 @@ I work where design and code meet. I'm equally at home in a design file and in a
  
 <p align="left">
   <a href="https://github.com/yunusekim"><img src="https://img.shields.io/badge/GitHub-yunusekim-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="GitHub"></a>
-  <!-- LinkedIn / e-posta / portfolyo eklemek için:
-  <a href="https://www.linkedin.com/in/KULLANICI-ADIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"></a>
-  <a href="mailto:ADRESIN@ornek.com"><img src="https://img.shields.io/badge/Email-Say_hi-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email"></a>
-  <a href="https://SITEN.com"><img src="https://img.shields.io/badge/Portfolio-Visit-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="Portfolio"></a>
-  -->
+  <a href="https://www.linkedin.com/in/yunusekim"><img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"></a>
+  <a href="mailto:info@yunusekim.com"><img src="https://img.shields.io/badge/Email-Say_hi-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email"></a>
+  <a href="https://www.yunusekim.com"><img src="https://img.shields.io/badge/Portfolio-Visit-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="Portfolio"></a>
 </p>
- 
----
- 
-<p align="center">
-  <i>Good design is invisible. Good code keeps it that way.</i> <img src="https://raw.githubusercontent.com/yunusekim/yunusekim/main/Hi.gif" width="20px" alt="waving hand">
-</p>
- 
